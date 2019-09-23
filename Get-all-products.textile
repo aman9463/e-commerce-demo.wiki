@@ -1,0 +1,128 @@
+Request Url: [lists](http://localhost:4000/lists)
+Response: 
+`
+[
+{
+"id": 1,
+"name": "Iphone X",
+"in_stock": true,
+"variants": [
+{
+"product_variant_id": 1,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "64GB",
+"color": "Red",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 2,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "64GB",
+"color": "Blue",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 3,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "64GB",
+"color": "Orange",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 4,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "128GB",
+"color": "Red",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 5,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "128GB",
+"color": "Blue",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 6,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "128GB",
+"color": "Orange",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 7,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "256GB",
+"color": "Red",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 8,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "256GB",
+"color": "Blue",
+"price": "80500",
+"discounted_price": "7000"
+},
+{
+"product_variant_id": 9,
+"product_name": "Iphone X",
+"description": "Meet the iPhone X - the device that's so smart that it responds to a tap, your voice, and even a glance. Elegantly designed with a large 14.73 cm (5.8) Super Retina screen and a durable front-and-back glass, this smartphone is designed to impress. What's more, you can charge this iPhone wirelessly.",
+"image_url": "/uploads/product_detail/image/1/iphone.jpeg",
+"in_stock": true,
+"storage_type": "256GB",
+"color": "Orange",
+"price": "80500",
+"discounted_price": "7000"
+}
+]
+},
+{
+"id": 2,
+"name": "Micro USB Cable",
+"in_stock": true,
+"variants": {
+"id": 3,
+"desc": "Fast Charging and Sync - 2.1A rapid Charge and sync simultaneously at a quick speed. Adapter connector with Micro USB cable ports Tough and Sleek - Durable nylon braided design with premium metal housing and toughened nylon fibre wound tightly around the cord lending it superior durability Superior Quality - Heat-resistant connectors ensure complete safety and durability Wide compatibility - Compatible with any charging adaptor, multi-port charging station or power bank",
+"image": {
+"url": "/uploads/product_detail/image/3/usb.jpeg"
+},
+"price": "199",
+"discounted_price": "109",
+"item_type": "Product",
+"item_id": 2
+}
+}
+]
+`
